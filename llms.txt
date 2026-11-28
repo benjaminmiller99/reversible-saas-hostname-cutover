@@ -1,0 +1,19 @@
+# reversible-saas-hostname-cutover
+
+> A typed Python example for short-TTL tenant DNS cutovers with rollback.
+
+## What this repository proves
+
+User outcome: A compact service workflow for reversible tenant hostname changes.
+Use case: tenant dns cutover
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `dns.record.update`
+
+Infrai capabilities used: dns.domain.add, dns.domain.get, dns.record.update
+Runnable entry points: see README.md
+Verification sources: `tests/test_tenant_cutover.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
