@@ -46,3 +46,7 @@ The snippet above stays copy-paste simple. Before you ship, a few **required** s
 **Account & key**
 
 **Reversible SaaS Hostname Cutover:** The [Infrai console](https://infrai.cc) issues one key that bills every capability together — no second signup when the next feature needs storage or a cron. Account setup and limits: https://docs.infrai.cc.
+
+## Further reading
+
+- [Customer DNS Instructions: Preserve Cutover Intent Across PDF and Processor Boundaries](docs/customer-dns-instructions-preserve-cutover-intent-1nnegr.md)
